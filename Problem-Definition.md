@@ -4,8 +4,8 @@
 One of Belagavi art and craft store is in need of pattern drawing machine which can draw different shapes and pattern
 
  1.1 Questions and answers
- |sl.no.|questions|Answers|
-|----|----------|--------|
+ |sl.no.|questions|Answers|Objective/Function/Constraint|
+|----|----------|--------|------|
 |1|What is the range of the budget?| less than Rs 3500|
 |2|should it run on electricity or battery|both|
  |3|how many design should it draw per min |2|
@@ -23,3 +23,13 @@ One of Belagavi art and craft store is in need of pattern drawing machine which 
 |15|whether the device should be portable| yes|
 |16| what should be the weight of the machine|
 |17| will the machine be used for commercial or personal purposes|personal|
+|18|what is size of system|1.5 cubic feet|constraint|
+
+1.2 
+
+
+
+
+
+
+

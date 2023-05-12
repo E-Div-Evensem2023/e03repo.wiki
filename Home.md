@@ -1,8 +1,1 @@
-1.Problem Definition### 
- Need Statement:****
- One of Belagavi art and craft store is in need of pattern drawing machine which can draw different shapes and pattern
-
- 1.1 Questions and answers
- |sl.no.|questions|Answers|
-|----|----------|--------|
-|1|
+![image](https://github.com/E-Div-Evensem2023/e03repo/assets/131449995/1f2b3b14-7449-44b8-91e6-832ca4d87d50)

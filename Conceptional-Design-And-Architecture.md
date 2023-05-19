@@ -1,14 +1,4 @@
-**MORPHOLOGICAL CHART**
 
-|serial no|Subfunctions|Means1|means2|means3|means4|
-|----------|-----------|-------|------|------|-------|
-|1|Material(to drawn for)|Paper|Fabric|Wood|
-|2|Indication after completion|Led lightning|Beep|Music|
-|3|Machine Controoled by|Software|Human interface|Semi automatic|
-|4|Drawing tools|Pencil|colours|Ink|Pens|
-|5|Motors used|Steeper motors|Servo motors|DC motors|
-
-***
 
 
 

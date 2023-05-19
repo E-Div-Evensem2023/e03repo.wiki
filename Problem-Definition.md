@@ -68,7 +68,7 @@ Problem definition to design a machine which is able to complete drawing in 30 s
 |5| 
 
 Problem definition 👍 Design a pattern drawing machine with straws two designs per minute which gives indication is stuck in middle or if the work is complete and should be able to draw one pattern at a time
-
+ 
 
 
 

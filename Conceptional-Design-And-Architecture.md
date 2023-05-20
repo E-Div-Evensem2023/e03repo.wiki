@@ -32,9 +32,7 @@
 |4|Indication|
 
 ***
-**FUNCTION CLUSTERING**
-|-----------------------|
-[Function clustering.docx](abc)
+
 
 
 

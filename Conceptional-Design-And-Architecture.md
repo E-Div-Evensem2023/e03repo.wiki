@@ -6,11 +6,11 @@
 
 |Objectives|Weights|
 |----------|---------|
-|Usage|4|
-|Reliability|6|
-|Ease of use|2|
-|Aesthetics|7|
-|Cost|9|
+|Usage||
+|Reliability||
+|Ease of use|1|
+|Aesthetics|4|
+|Cost|5|
 
 ***
 

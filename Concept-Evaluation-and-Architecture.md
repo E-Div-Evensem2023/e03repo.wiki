@@ -4,8 +4,8 @@
 |------------|------------|----------|----------|-----------|
 |power supply|4|++|Datum|+|
 |Reliablity|6|+|Datum|+|
-|Ease of use|2|--|Datum++|
-|Portablity|4|+|Datum|-|
+|Ease of use|2|--|Datum|
+|Portablity|4|+|Datum|-|++|
 |Aesthetics|7|+|Datum|++|
 |Cost|9|++|Datum|-|
 |Score(+)||43||27|

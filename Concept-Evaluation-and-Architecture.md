@@ -26,4 +26,5 @@ DESIGN 2
 
 DESIGN 3
 
-![WhatsApp Image 2023-05-21 at 11 40 29](https://github.com/E-Div-Evensem2023/e03repo/assets/131450519/8a99d9f6-e029-4c71-9bd6-11239a0830b5)
+![Screenshot 2023-05-22 082333](https://github.com/E-Div-Evensem2023/e03repo/assets/131450519/a0aa454f-239f-4308-b279-a4bde0179ada)
+

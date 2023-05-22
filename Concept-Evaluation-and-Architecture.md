@@ -32,7 +32,7 @@
 
 |Indication|Drawing unit|Control unit|sensing unit|
 |-------------|--------------|----------------|-------------|
-|Spatial||||
+|Spatial|--|--|--|
 |Data||YES|YES|
 |Material||||
 

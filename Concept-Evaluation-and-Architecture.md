@@ -24,6 +24,19 @@
 
 
 ***
+DESIGN 1(Nisarga)  
+
+![WhatsApp Image 2023-05-21 at 14 12 22](https://github.com/E-Div-Evensem2023/e03repo/assets/131450519/2eb57daf-fc1f-4003-9f44-79c29d470eb3)
+
+
+DESIGN 2(Darshan)
+
+![WhatsApp Image 2023-05-21 at 14 12 23](https://github.com/E-Div-Evensem2023/e03repo/assets/131450519/6a42be05-6d77-471b-8cfd-ae5094a5f9ae)
+
+
+DESIGN 3(Chandrashekhar)
+
+![Screenshot 2023-05-22 082333](https://github.com/E-Div-Evensem2023/e03repo/assets/131450519/a0aa454f-239f-4308-b279-a4bde0179ada)
 
 ***
 
@@ -32,7 +45,7 @@
 
 |Indication|Drawing unit|Control unit|sensing unit|
 |-------------|--------------|----------------|-------------|
-|Spatial|--|--|--|
+|Spatial||||
 |Data||YES|YES|
 |Material||||
 
@@ -59,5 +72,3 @@
 
 **SELECTED CONCEPT**
 Design 1(Nisarga)
-
-![WhatsApp Image 2023-05-21 at 14 12 22](https://github.com/E-Div-Evensem2023/e03repo/assets/131450519/711c26d2-64e2-4a62-bff9-4fd4e038ef28)

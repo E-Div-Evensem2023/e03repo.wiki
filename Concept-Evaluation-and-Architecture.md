@@ -8,9 +8,9 @@
 |Aesthetics|3|++|Datum|+|
 |Cost|5|+|Datum|--|
 
-|Score|(+)|
-|Score|(-)|
-|Total|
+|Score|(+)|16|0|5|
+|Score|(-)|4|0|15|
+|Total||12|0|-10|
 
 
 ***

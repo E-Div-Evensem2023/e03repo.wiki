@@ -1,3 +1,14 @@
+**ASSIGN WEIGHTS TO THE OBJECTIVES**
+
+|Objectives|Weights|
+|----------|---------|
+|portability|1|
+|Reliability|2|
+|Ease of use|4|
+|Aesthetics|3|
+|Cost|5|
+
+***
 **PUGH CHART**
 
 |Design objectives|Weight|Nisarga|Darshan|Chandrashekhar|

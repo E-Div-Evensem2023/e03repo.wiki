@@ -66,7 +66,7 @@ For 5v: 5v*0.1=0.5W
 
 For 12v: 12v * 0.3=3.6W
 
-So for DC motor we decided to use 12v 2A adapter, For Servo motor we decided to use 5V 1A adapter and for Arduino we decided to use 5v 1A adapter.
+So for DC motor we decided to use 12v 5A adapter, For Servo motor we decided to use 5V 1A adapter and for Arduino we decided to use 5v 1A adapter.
 
 Total current for the circuit=dc motor + servo + Arduino  = 0.6A + 0.1A + 0.2A = 0.9A
 Total power= voltage X total current = 12 X 0.9 = 10.8 Watts

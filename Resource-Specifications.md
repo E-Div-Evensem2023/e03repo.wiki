@@ -35,3 +35,41 @@ Density:
 Mass:
 Volume:
 
+
+
+
+
+
+
+
+POWER CALCULATIONS
+For DC motor:12v
+For arduino:5v
+For Servo motor:5v
+For 12V adapter :current of DC motor is 300mA
+
+Number of DC motor: 2
+
+Total current is 300mA*2=600mA=0.6A
+
+For 5V adapter: current of Servo motor is 100mA
+
+Number of Servo motor: 1
+Total current is 100mA*1=100mA=0.1A
+
+For 5v adapter : Arduino = 200mA
+Power=voltage * current
+
+For 5v: 5v*0.2=1W
+
+For 5v: 5v*0.1=0.5W
+
+For 12v: 12v * 0.3=3.6W
+
+So for DC motor we decided to use 12v 2A adapter, For Servo motor we decided to use 5V 1A adapter and for Arduino we decided to use 5v 1A adapter.
+
+Total current for the circuit=dc motor + servo + Arduino  = 0.6A + 0.1A + 0.2A = 0.9A
+Total power= voltage X total current = 12 X 0.9 = 10.8 Watts
+
+
+

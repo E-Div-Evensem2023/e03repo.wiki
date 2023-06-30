@@ -19,14 +19,20 @@
 
 ### **Motor selection**
 1.
-Density:
-Mass:
-Volume:
+MASS OF PEN HOLDER 
+Density = 1.188 g/cm^3
+  Volume = 89.067 cm^3
+
+  Mass = Density * Volume
+       = 1.188 g/cm^3 * 89.067 cm^3
+       = 105.811 g
+
 2.
+MASS OF STEEL RODS
 Density:
 Mass:
 Volume:
-3.
+3.MASS OF ACRYLIC SHEET
 Density:
 Mass:
 Volume:
